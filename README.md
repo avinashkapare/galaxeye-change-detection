@@ -48,7 +48,7 @@ python eval_tta.py --split test --weights /path/to/best_model.pth
 ```
 
 ## Model Weights
-Add public Google Drive / Hugging Face link here after uploading `best_model.pth`.
+https://drive.google.com/file/d/1NO-yxWd6qqqJuml6tPySXnspekdaOZx6/view?usp=sharing
 
 ## Results
 Fill this table after final evaluation.
