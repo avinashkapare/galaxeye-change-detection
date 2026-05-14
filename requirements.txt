@@ -1,0 +1,11 @@
+torch
+torchvision
+segmentation-models-pytorch
+tifffile
+opencv-python
+numpy
+PyYAML
+tqdm
+matplotlib
+albumentations
+torchmetrics
